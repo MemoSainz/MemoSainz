@@ -58,7 +58,7 @@ Here are some ideas to get you started:
         </tr>
         <tr>
             <td>Hobbies</td>
-            <td>Reading, Epic Music, Gym & praying</td>
+            <td>Reading, Epic Music & Gym</td>
         </tr>
         <tr>
             <td>Favorite Distro</td>
